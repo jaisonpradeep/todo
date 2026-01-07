@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibrant Monthly Todo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <div class="app-container">
+        <header>
+            <h1 id="month-year-display">January 2026</h1>
+            <div class="nav-controls">
+                <button id="prev-month-btn" class="icon-btn">&lt;</button>
+                <button id="next-month-btn" class="icon-btn">&gt;</button>
+            </div>
+        </header>
+
+        <div class="calendar-grid" id="calendar-grid">
+            <!-- Days will be generated here -->
+        </div>
+
+        <div class="stats-panel">
+            <div class="stat-card">
+                <h3>Total Tasks</h3>
+                <p id="total-tasks">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>Completed</h3>
+                <p id="completed-tasks">0</p>
+            </div>
+            <div class="stat-card progress-card">
+                <h3>Progress</h3>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill" style="width: 0%"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal for adding/viewing tasks -->
+    <div class="modal-overlay hidden" id="task-modal">
+        <div class="modal-content glass-panel">
+            <button class="close-btn" id="close-modal">&times;</button>
+            <h2 id="modal-date-title">Tasks for ...</h2>
+
+            <ul class="task-list" id="modal-task-list">
+                <!-- Tasks go here -->
+            </ul>
+
+            <form id="add-task-form">
+                <input type="text" id="new-task-input" placeholder="Add a new task..." required>
+                <button type="submit" class="add-btn">+</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
